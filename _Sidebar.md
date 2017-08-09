@@ -1,0 +1,9 @@
+* [Home](/)
+* Development
+  * [API v3 Guidelines](api-v3-guidelines)
+* Operations
+  * [Meetings](https://wiki.eclipse.org/Dirigible/Meetings)
+  * [Issues](https://github.com/eclipse/dirigible/issues)
+* [Previous Versions](v2)
+* [Contacts](https://dev.eclipse.org/mailman/listinfo/dirigible-dev)
+* [Site](http://www.dirigible.io)
