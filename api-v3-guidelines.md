@@ -84,10 +84,21 @@ API developers have to follow the rules below when introducing new APIs, which r
 ### Object Instantiation
 
 1. In case it is required (e.g. for performance reasons) to instantiate an object from the Javascript engine side in the JVM side, it can be used the function **instantiate()** in the **java** module
-2. To call a method of such an object can be used the **invoke()** function.
-3. To deallocate the resources in the JVM when the object is no more needed, can be used **free()** function.
 
 ```javascript
+
+    var dateInstance = java.instantiate('java.sql.Date', [123456]);
+
+```
+
+### Object's Method Invocation
+
+1. To call a method of such an object can be used the **invoke()** function.
+2. To deallocate the resources in the JVM when the object is no more needed, can be used **free()** function.
+
+```javascript
+
+    ...
 
     this.setDate = function(index, value) {
 		if(value!==null && value!==undefined) {
@@ -100,12 +111,17 @@ API developers have to follow the rules below when introducing new APIs, which r
 		} else {
 			this.setNull(index, this.SQLTypes.DATE);
 		}
-	};
+    };
+
+    ...
+
 ```
 
-4. In case you expect the return type of the method call to be an Object instance, additional parameter **deep** have to be added. It is available in the **call()** as well as in the **invoke()** functions.
+3. In case you expect the return type of the method call to be an Object instance, additional parameter **deep** have to be added. It is available in the **call()** as well as in the **invoke()** functions.
 
 ```javascript
+
+    ...
 
     exports.getConnection = function(databaseType, datasourceName) {
 	var instance = java.call('org.eclipse.dirigible.api.v3.db.DatabaseFacade', 'getConnection', [databaseType, datasourceName], true);
@@ -124,7 +140,7 @@ API developers have to follow the rules below when introducing new APIs, which r
 		var statement = new Statement();
 		statement.uuid = statementInstance.uuid;
 		return statement;
-	};
+    };
 
     ...
 
