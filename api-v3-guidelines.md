@@ -124,9 +124,9 @@ API developers have to follow the rules below when introducing new APIs, which r
     ...
 
     exports.getConnection = function(databaseType, datasourceName) {
-	var instance = java.call('org.eclipse.dirigible.api.v3.db.DatabaseFacade', 'getConnection', [databaseType, datasourceName], true);
+	var connectionInstance = java.call('org.eclipse.dirigible.api.v3.db.DatabaseFacade', 'getConnection', [databaseType, datasourceName], true);
 	var connection = new Connection();
-	connection.uuid = instance.uuid;
+	connection.uuid = connectionInstance.uuid;
 	return connection;
     };
 
