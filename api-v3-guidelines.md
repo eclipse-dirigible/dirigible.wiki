@@ -10,6 +10,8 @@ API developers have to follow the rules below when introducing new APIs, which r
 1. From the Java side a "facade" has to be implemented with public static methods, which are supposed to be called by the Javascript engine.
 2. It is highly recommended the facade's methods to have input and output parameters only as primitives.
 
+> Sample Java Facade:
+
 ```java
 
     ...
@@ -26,7 +28,24 @@ API developers have to follow the rules below when introducing new APIs, which r
 
 ```
 
+> Sample Javascript Call:
+
+```javascript
+
+    ...
+
+    exports.getAttribute = function(name) {
+	var attr = java.call('org.eclipse.dirigible.api.v3.http.HttpRequestFacade', 'getAttribute', [name]);
+	return attr;
+    };
+
+    ...
+
+```
+
 3. In case of complex parameters needed, a serialization and deserialization to/from JSON have to be considered.
+
+> Sample Java Facade:
 
 ```java
 
@@ -44,26 +63,9 @@ API developers have to follow the rules below when introducing new APIs, which r
     ...
 ```
 
-4. It is highly recommended the the Java facade and Javascript API module to relate to each other as 1:1
-5. The Javascript modules must be placed in repositories in the GitHub's DirigibleLabs organization following the naming convention "api-v3-XXX" where the XXX is the particular name of the API group of modules e.g. core, http, utils, etc.
-
-> e.g. https://github.com/dirigiblelabs/api-v3-http
-
-6. The repository should have a root folder named in the same way as the API group part of the repository following the subfolder "v3". All the modules in this group should be placed under "v3" subfolder and below.
-7. A separate module in the main [Eclipse Dirigible](https://github.com/eclipse/dirigible) repository have to be created under the "content" subfolder containing all the "webjars" modules.
-
-> e.g. https://github.com/eclipse/dirigible/tree/3.0-poc/content/api-http
-
-8. The API which is used in this case is **call()** of the built-in **java** module.
+> Sample Javascript Call:
 
 ```javascript
-
-    ...
-
-    exports.getAttribute = function(name) {
-	var attr = java.call('org.eclipse.dirigible.api.v3.http.HttpRequestFacade', 'getAttribute', [name]);
-	return attr;
-    };
 
     ...
 
@@ -77,9 +79,20 @@ API developers have to follow the rules below when introducing new APIs, which r
 
 ```
 
-9. The necessary test cases have to be introduced in the "dirigible-api-tests" module [https://github.com/eclipse/dirigible/blob/3.0-poc/modules/api-tests/src/main/java/org/eclipse/dirigible/api/v3/test/AbstractApiSuiteTest.java](https://github.com/eclipse/dirigible/blob/3.0-poc/modules/api-tests/src/main/java/org/eclipse/dirigible/api/v3/test/AbstractApiSuiteTest.java), to guarantee the compatibility between the Javascript engines.
+4. It is highly recommended the the Java facade and Javascript API module to relate to each other as 1:1
+5. The Javascript modules must be placed in repositories in the GitHub's DirigibleLabs organization following the naming convention "api-v3-XXX" where the XXX is the particular name of the API group of modules e.g. core, http, utils, etc.
 
-> e.g. https://github.com/eclipse/dirigible/tree/3.0-poc/modules/api-tests/src/main/resources/http/v3
+> e.g. https://github.com/dirigiblelabs/api-v3-http
+
+6. The repository should have a root folder named in the same way as the API group part of the repository following the subfolder "v3". All the modules in this group should be placed under "v3" subfolder and below.
+7. A separate module in the main [Eclipse Dirigible](https://github.com/eclipse/dirigible) repository have to be created under the "content" subfolder containing all the "webjars" modules.
+
+> e.g. https://github.com/eclipse/dirigible/tree/master/content/api-http
+
+8. The API which is used in this case is **call()** of the built-in **java** module.
+9. The necessary test cases have to be introduced in the "dirigible-api-tests" module [https://github.com/eclipse/dirigible/blob/master/api/api-facades/api-tests/src/main/java/org/eclipse/dirigible/api/v3/test/AbstractApiSuiteTest.java](https://github.com/eclipse/dirigible/blob/master/api/api-facades/api-tests/src/main/java/org/eclipse/dirigible/api/v3/test/AbstractApiSuiteTest.java), to guarantee the compatibility between the Javascript engines.
+
+> e.g. https://github.com/eclipse/dirigible/tree/master/api/api-facades/api-tests/src/main/resources/http/v3
 
 ### Object Instantiation
 
