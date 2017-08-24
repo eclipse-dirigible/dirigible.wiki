@@ -87,7 +87,7 @@ API developers have to follow the rules below when introducing new APIs, which r
 6. The repository should have a root folder named in the same way as the API group part of the repository following the subfolder "v3". All the modules in this group should be placed under "v3" subfolder and below.
 7. A separate module in the main [Eclipse Dirigible](https://github.com/eclipse/dirigible) repository have to be created under the "content" subfolder containing all the "webjars" modules.
 
-> e.g. https://github.com/eclipse/dirigible/tree/master/content/api-http
+> e.g. https://github.com/eclipse/dirigible/tree/master/api/api-javascript/api-http
 
 8. The API which is used in this case is **call()** of the built-in **java** module.
 9. The necessary test cases have to be introduced in the "dirigible-api-tests" module [https://github.com/eclipse/dirigible/blob/master/api/api-facades/api-tests/src/main/java/org/eclipse/dirigible/api/v3/test/AbstractApiSuiteTest.java](https://github.com/eclipse/dirigible/blob/master/api/api-facades/api-tests/src/main/java/org/eclipse/dirigible/api/v3/test/AbstractApiSuiteTest.java), to guarantee the compatibility between the Javascript engines.
