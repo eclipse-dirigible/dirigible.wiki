@@ -6,6 +6,7 @@ Eclipse Dirigible is a cloud development platform providing both development too
 * Development
   * [Lighthouse Scenario](lighthouse-scenario)
   * [API v3 Guidelines](api-v3-guidelines)
+  * [WebIDE Guidelines](webide-v3-guidelines)
 * Operations
   * [Meetings](https://wiki.eclipse.org/Dirigible/Meetings)
   * [Issues](https://github.com/eclipse/dirigible/issues)
