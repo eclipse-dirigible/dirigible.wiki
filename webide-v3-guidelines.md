@@ -1,7 +1,7 @@
 WebIDE v3.x Guidelines
 ---
 
-Since version 3.0 Dirigible WebIDE is no more based on Eclipse RAP and OSGi/Equinox frameworks. It is base on Google AngularJS and Twitter Bootstrap as a basis as well as the GoldenLayout framework for window management. There are several "must know" principles on which the perspectives, views and editors are built as of now.
+Since version 3.0 Dirigible WebIDE is no more based on Eclipse RAP and OSGi/Equinox frameworks. It is based on Google AngularJS and Twitter Bootstrap as a foundation as well as the GoldenLayout framework for window management. There are several "must know" principles on which the perspectives, views and editors are built as of now.
 
 1. **Atomicity** - each and every view and editor have to provide atomic set of capabilities without cross references to the other views/editors. For instance every editor have to perform the "save" functionality by itself by calling the corresponding backend service.
 2. **Loosely Coupling** - every view/editor must communicate with the other views/editors only via the MessageHub. More details about the current APIs below.
