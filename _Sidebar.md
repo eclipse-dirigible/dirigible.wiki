@@ -4,6 +4,7 @@
   * [API v3 Guidelines](api-v3-guidelines)
   * [WebIDE Guidelines](webide-v3-guidelines)
   * [Engines List](engines-v3-list)
+  * [Files List](files-v3-list)
 * Operations
   * [Meetings](https://wiki.eclipse.org/Dirigible/Meetings)
   * [Issues](https://github.com/eclipse/dirigible/issues)
