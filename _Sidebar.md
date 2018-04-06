@@ -5,6 +5,7 @@
   * [WebIDE Guidelines](webide-v3-guidelines)
   * [Engines List](engines-v3-list)
   * [Artefacts List](artefacts-v3-list)
+  * [Persistence Layer](persistence-layer)
 * Operations
   * [Meetings](https://wiki.eclipse.org/Dirigible/Meetings)
   * [Issues](https://github.com/eclipse/dirigible/issues)
