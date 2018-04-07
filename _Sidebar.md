@@ -6,6 +6,7 @@
   * [Engines List](engines-v3-list)
   * [Artefacts List](artefacts-v3-list)
   * [Persistence Layer](persistence-layer)
+  * [REST Layer](rest-layer)
 * Operations
   * [Meetings](https://wiki.eclipse.org/Dirigible/Meetings)
   * [Issues](https://github.com/eclipse/dirigible/issues)
