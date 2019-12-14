@@ -77,9 +77,13 @@ Release Process
     cd <upload>
     scp -r R-4.0-201911241404 ndelchev@build.eclipse.org:/downloads/dirigible/drops/
 
+---
+
 ### Validate Trial
 
 > https://try.ingress.pro.promart.shoot.canary.k8s-hana.ondemand.com/
+
+---
 
 ### Upload to Maven Central (JDK 11+)
 
@@ -92,6 +96,8 @@ Release Process
 * Close
 * Release
 
+---
+
 ### Change Version for Development
 
     mvn versions:set -DnewVersion=3.0.3-SNAPSHOT
@@ -100,22 +106,30 @@ Release Process
     git commit -m "version set to 3.0.3-SNAPSHOT for development"
     git push
 
+---
+
 ### Advertising
 
 #### Create News Article
 
 > https://github.com/dirigible-io/dirigible-io.github.io/tree/master/_posts/news
 
-#### Mail to dirigible-dev@eclipse.org
->  Mail to dirigible-dev@eclipse.org
+#### Notify community via e-mail
+
+>  Send e-mail to dirigible-dev@eclipse.org
 
 #### Share via social media
 
 > https://twitter.com/dirigible_io
+
 > https://news.ycombinator.com/
+
 > https://www.facebook.com/dirigible.io/
+
 > https://www.linkedin.com/groups/8413366/
+
+---
 
 ### Celebration
 
-#### Beer
+# Beer
