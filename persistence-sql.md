@@ -4,6 +4,8 @@
 
 The **SQL** module provides a factory and builders for defining SQL scripts.
 
+* [SQL Builders Module](https://github.com/eclipse/dirigible/tree/master/modules/database/database-sql)
+
 It is inspired by the Javascript library [Squel](https://hiddentao.com/squel/), but not limited to its features nor striving for compatibility.
 
 It aims at achieving:
