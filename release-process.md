@@ -1,0 +1,121 @@
+Release Process
+---
+
+### Verify the Codebase
+
+    git pull
+    mvn clean install
+    mvn javadoc:javadoc
+
+### Change Version for Release
+
+    mvn versions:set -DnewVersion=3.0.2
+    mvn clean install
+    git add .
+    git commit -m "version set to 3.0.2 for release"
+    git push
+
+### Create Branch
+
+> https://github.com/eclipse/dirigible/
+
+### Build Release
+
+> https://travis-ci.org/eclipse/dirigible
+
+### Update Downloads
+
+#### Working Directory
+
+    cd ~/data/work/releases/dirigible/<branch>
+
+#### Reset to Branch
+
+    git clone -b <branch> https://github.com/eclipse/dirigible.git
+
+#### Local Build (JDK 11+)
+
+    mvn clean install
+
+#### Prepare for Upload
+
+    mkdir /data/work/upload/<branch-folder>/
+    mkdir /data/work/upload/<branch-folder>/tomcat/
+    mkdir /data/work/upload/<branch-folder>/tomcat/desktop-all
+    cp releng/desktop-all/target/ROOT.war /data/work/upload/<branch-folder>/tomcat/desktop-all
+    cp releng/desktop-all/target/dirigible-desktop-all-*.jar /data/work/upload/<branch-folder>/tomcat/desktop-all
+    mkdir /data/work/upload/<branch-folder>/tomcat/server-all
+    cp releng/server-all/target/ROOT.war /data/work/upload/<branch-folder>/tomcat/server-all
+    mkdir /data/work/upload/<branch-folder>/tomcat/server-runtime
+    cp releng/server-runtime/target/ROOT.war /data/work/upload/<branch-folder>/tomcat/server-runtime
+    mkdir /data/work/upload/<branch-folder>/tomcat/server-database
+    cp releng/server-database/target/ROOT.war /data/work/upload/<branch-folder>/tomcat/server-database
+    mkdir /data/work/upload/<branch-folder>/tomcat/server-javascript
+    cp releng/server-javascript/target/ROOT.war /data/work/upload/<branch-folder>/tomcat/server-javascript
+
+#### Local Build (JDK 8)
+
+    mvn clean install
+
+#### Prepare for Upload
+
+    mkdir /data/work/upload/<branch-folder>/tomcat/sap-all
+    cp releng/sap-all/target/ROOT.war /data/work/upload/<branch-folder>/tomcat/sap-all
+
+
+> For releases <branch-folder> should be named as follows: 
+
+    R-<major>.<minor>-<datetime tag> e.g. R-2.1-201510071717
+
+> For milestones <branch-folder> should be named as follows: 
+
+    M<date tag>-<time tag> e.g. M20151117-1717
+
+
+### Remote Copy
+
+    cd <upload>
+    scp -r R-4.0-201911241404 ndelchev@build.eclipse.org:/downloads/dirigible/drops/
+
+### Validate Trial
+
+> https://try.ingress.pro.promart.shoot.canary.k8s-hana.ondemand.com/
+
+### Upload to Maven Central (JDK 11+)
+
+    mvn clean install
+    mvn javadoc:jar
+    mvn deploy -P release -DskipTests
+
+> https://oss.sonatype.org/#nexus-search;quick~dirigible
+  
+* Close
+* Release
+
+### Change Version for Development
+
+    mvn versions:set -DnewVersion=3.0.3-SNAPSHOT
+    mvn clean install
+    git add .
+    git commit -m "version set to 3.0.3-SNAPSHOT for development"
+    git push
+
+### Advertising
+
+#### Create News Article
+
+> https://github.com/dirigible-io/dirigible-io.github.io/tree/master/_posts/news
+
+#### Mail to dirigible-dev@eclipse.org
+>  Mail to dirigible-dev@eclipse.org
+
+#### Share via social media
+
+> https://twitter.com/dirigible_io
+> https://news.ycombinator.com/
+> https://www.facebook.com/dirigible.io/
+> https://www.linkedin.com/groups/8413366/
+
+### Celebration
+
+#### Beer
