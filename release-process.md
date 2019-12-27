@@ -60,7 +60,7 @@ Release Process
 
 #### Local Build (JDK 8)
 
-    mvn clean install
+    mvn clean install -Djava.version=1.8
 
 #### Prepare for Upload
 
