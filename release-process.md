@@ -97,6 +97,7 @@ Release Process
 
 ### Upload to Maven Central (JDK 11+)
 
+    cd ~/data/work/releases/dirigible/<branch>/dirigible
     mvn clean install
     mvn javadoc:jar
     mvn deploy -P release -DskipTests
