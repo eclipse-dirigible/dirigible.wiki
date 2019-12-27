@@ -27,7 +27,11 @@ Release Process
 
 #### Working Directory
 
-    cd ~/data/work/releases/dirigible/<branch>
+    cd ~/data/work/releases/dirigible/
+    mkdir <branch> (e.g. 4.1.0)
+    cd <branch>
+
+
 
 #### Reset to Branch
 
