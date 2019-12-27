@@ -44,19 +44,19 @@ Release Process
 
 #### Prepare for Upload
 
-    mkdir /data/work/upload/<branch-folder>/
-    mkdir /data/work/upload/<branch-folder>/tomcat/
-    mkdir /data/work/upload/<branch-folder>/tomcat/desktop-all
-    cp releng/desktop-all/target/ROOT.war /data/work/upload/<branch-folder>/tomcat/desktop-all
-    cp releng/desktop-all/target/dirigible-desktop-all-*.jar /data/work/upload/<branch-folder>/tomcat/desktop-all
-    mkdir /data/work/upload/<branch-folder>/tomcat/server-all
-    cp releng/server-all/target/ROOT.war /data/work/upload/<branch-folder>/tomcat/server-all
-    mkdir /data/work/upload/<branch-folder>/tomcat/server-runtime
-    cp releng/server-runtime/target/ROOT.war /data/work/upload/<branch-folder>/tomcat/server-runtime
-    mkdir /data/work/upload/<branch-folder>/tomcat/server-database
-    cp releng/server-database/target/ROOT.war /data/work/upload/<branch-folder>/tomcat/server-database
-    mkdir /data/work/upload/<branch-folder>/tomcat/server-javascript
-    cp releng/server-javascript/target/ROOT.war /data/work/upload/<branch-folder>/tomcat/server-javascript
+    mkdir ~/data/work/upload/<branch-folder>/
+    mkdir ~/data/work/upload/<branch-folder>/tomcat/
+    mkdir ~/data/work/upload/<branch-folder>/tomcat/desktop-all
+    cp releng/desktop-all/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/desktop-all
+    cp releng/desktop-all/target/dirigible-desktop-all-*.jar ~/data/work/upload/<branch-folder>/tomcat/desktop-all
+    mkdir ~/data/work/upload/<branch-folder>/tomcat/server-all
+    cp releng/server-all/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/server-all
+    mkdir ~/data/work/upload/<branch-folder>/tomcat/server-runtime
+    cp releng/server-runtime/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/server-runtime
+    mkdir ~/data/work/upload/<branch-folder>/tomcat/server-database
+    cp releng/server-database/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/server-database
+    mkdir ~/data/work/upload/<branch-folder>/tomcat/server-javascript
+    cp releng/server-javascript/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/server-javascript
 
 #### Local Build (JDK 8)
 
@@ -64,8 +64,8 @@ Release Process
 
 #### Prepare for Upload
 
-    mkdir /data/work/upload/<branch-folder>/tomcat/sap-all
-    cp releng/sap-all/target/ROOT.war /data/work/upload/<branch-folder>/tomcat/sap-all
+    mkdir ~/data/work/upload/<branch-folder>/tomcat/sap-all
+    cp releng/sap-all/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/sap-all
 
 
 > For releases <branch-folder> should be named as follows: 
