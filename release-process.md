@@ -71,6 +71,7 @@ Release Process
 
 > update the correct release and artefacts paths
 
+#### Notes
 
 > For releases <branch-folder> should be named as follows: 
 
