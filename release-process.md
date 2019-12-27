@@ -67,6 +67,10 @@ Release Process
     mkdir ~/data/work/upload/<branch-folder>/tomcat/sap-all
     cp releng/sap-all/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/sap-all
 
+#### Prepare Index for Upload
+
+> update the correct release and artefacts paths
+
 
 > For releases <branch-folder> should be named as follows: 
 
