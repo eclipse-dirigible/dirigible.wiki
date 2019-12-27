@@ -36,6 +36,7 @@ Release Process
 #### Reset to Branch
 
     git clone -b <branch> https://github.com/eclipse/dirigible.git
+    cd dirigible
 
 #### Local Build (JDK 11+)
 
