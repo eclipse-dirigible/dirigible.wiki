@@ -2,7 +2,7 @@ Welcome to the Eclipse Dirigible Wiki!
 ---
 Eclipse Dirigible is a cloud development platform providing both development tools and runtime environment. It supports full development life-cycle of on-demand business applications by leveraging the in-system programming models and rapid application development techniques.
 
-* [Home]()
+* [Home](/eclipse/dirigible/wiki/)
 * Development
   * [API v4 Guidelines](api-v4-guidelines)
   * [WebIDE Guidelines](webide-v3-guidelines)
