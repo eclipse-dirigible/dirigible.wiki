@@ -1,6 +1,10 @@
 Release Process
 ---
 
+### Set the Java version - 11+
+
+    export JAVA_HOME=/Library/Java/JavaVirtualMachines/amazon-corretto-11.jdk/Contents/Home/
+
 ### Verify the Codebase
 
     git pull
@@ -60,6 +64,7 @@ Release Process
 
 #### Local Build (JDK 8)
 
+    export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_172.jdk/Contents/Home
     mvn clean install -Djava.version=1.8
 
 #### Prepare for Upload
