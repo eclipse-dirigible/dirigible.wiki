@@ -106,6 +106,7 @@ Release Process
 
 ### Upload to Maven Central (JDK 11+)
 
+    export JAVA_HOME=/Library/Java/JavaVirtualMachines/amazon-corretto-11.jdk/Contents/Home/
     cd ~/data/work/releases/dirigible/<branch>/dirigible
     mvn clean install
     mvn javadoc:jar
