@@ -66,6 +66,10 @@ Release Process
 
     mkdir ~/data/work/upload/<branch-folder>/tomcat/sap-all
     cp releng/sap-all/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/sap-all
+    mkdir ~/data/work/upload/<branch-folder>/tomcat/sap-cms
+    cp releng/sap-all/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/sap-cms
+    mkdir ~/data/work/upload/<branch-folder>/tomcat/sap-all-ephemeral
+    cp releng/sap-all/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/sap-all-ephemeral
 
 #### Prepare Index for Upload
 
