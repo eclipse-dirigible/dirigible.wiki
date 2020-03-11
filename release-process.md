@@ -93,7 +93,7 @@ Release Process
 
 ### Remote Copy
 
-    cd <upload>
+    cd ~/data/work/upload/
     scp -r R-4.0-201911241404 ndelchev@build.eclipse.org:/downloads/dirigible/drops/
 
 ---
