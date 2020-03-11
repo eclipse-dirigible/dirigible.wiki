@@ -100,7 +100,7 @@ Release Process
 
 ### Validate Trial
 
-> https://try.ingress.pro.promart.shoot.canary.k8s-hana.ondemand.com/
+> http://trial.dirigible.io
 
 ---
 
