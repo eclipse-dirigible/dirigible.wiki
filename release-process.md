@@ -78,7 +78,7 @@ Release Process
 
 #### Prepare Index for Upload
 
-> update the correct release and artefacts paths
+> update the correct release and artefacts paths [/eclipse/dirigible/wiki/release-index-source](/eclipse/dirigible/wiki/release-index-source)
 
 #### Notes
 
