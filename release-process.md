@@ -119,6 +119,12 @@ Release Process
 
 ---
 
+### Draft New Release
+
+> https://github.com/eclipse/dirigible/releases
+
+---
+
 ### Change Version for Development
 
     mvn versions:set -DnewVersion=3.0.3-SNAPSHOT
@@ -128,6 +134,7 @@ Release Process
     git push
 
 ---
+
 
 ### Advertising
 
