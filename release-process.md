@@ -14,7 +14,6 @@ Release Process
 ### Change Version for Release
 
     mvn versions:set -DnewVersion=3.0.2
-    mvn clean install
     git add .
     git commit -m "version set to 3.0.2 for release"
     git push
@@ -65,7 +64,7 @@ Release Process
 #### Local Build (JDK 8)
 
     export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_172.jdk/Contents/Home
-    mvn clean install -Djava.version=1.8
+    mvn clean install -Djava.version=1.8 -DskipTests
 
 #### Prepare for Upload
 
