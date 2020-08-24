@@ -6,7 +6,7 @@
 	<table style="background-color: #444; width: 100%; height: 105px;">
 		<tbody><tr>
 			<td style="width: 150px; padding-left: 10px"><img src="http://download.eclipse.org/dirigible/dirigible.png" height="86"></td>
-			<td><font class="indextop">Eclipse Dirigible Downloads: Release of 4.2</font><br>
+			<td><font class="indextop">Eclipse Dirigible Downloads: Release of 5.1</font><br>
 			<font class="indexsub">downloads from the Eclipse Dirigible project</font></td>
 		</tr>
 	</tbody></table>
@@ -30,15 +30,14 @@
  		<tr><td align="left"> 
 			<table width="100%" cellspacing="0" cellpadding="3"> 
 				<tbody><tr><td width="70%"><b>Type</b></td><td><b>Location</b></td></td></tr>
-				<tr><td width="70%"><b>Desktop All</b> - <i>Standalone distributions containing all the features with disabled role based access</i></td><td><a href="http://www.eclipse.org/downloads/download.php?file=/dirigible/drops/R-4.2-202001141444/tomcat/desktop-all/ROOT.war">tomcat/desktop-all/ROOT.war</a></td></tr>
-				<tr><td width="70%"><b>Server All</b> - <i>Useful for all kind of activities like development, operation, monitoring, documentation, transport, etc.</i></td><td><a href="http://www.eclipse.org/downloads/download.php?file=/dirigible/drops/R-4.2-202001141444/tomcat/server-all/ROOT.war">tomcat/server-all/ROOT.war</a></td></tr>
-				<tr><td width="70%"><b>Server Runtime</b> - <i>Useful for production environment where no development tooling is required.</i></td><td><a href="http://www.eclipse.org/downloads/download.php?file=/dirigible/drops/R-4.2-202001141444/tomcat/server-runtime/ROOT.war">tomcat/server-runtime/ROOT.war</a></td></tr>
-				<tr><td width="70%"><b>Desktop All</b> - <i>Useful for standalone usage for development purposes.</i></td><td><a href="http://www.eclipse.org/downloads/download.php?file=/dirigible/drops/R-4.2-202001141444/tomcat/desktop-all/ROOT.war">tomcat/desktop-all/ROOT.war</a></td></tr>
-				<tr><td width="70%"><b>Server Database</b> - <i>Useful for database administrators, where only the database tooling is required.</i></td><td><a href="http://www.eclipse.org/downloads/download.php?file=/dirigible/drops/R-4.2-202001141444/tomcat/server-database/ROOT.war">tomcat/server-database/ROOT.war</a></td></tr>
-				<tr><td width="70%"><b>Server JavaScript</b> - <i>Useful for JavaScript developers, where only the core functionality is included.</i></td><td><a href="http://www.eclipse.org/downloads/download.php?file=/dirigible/drops/R-4.2-202001141444/tomcat/server-javascript/ROOT.war">tomcat/server-javascript/ROOT.war</a></td></tr>
-				<tr><td width="70%"><b>SAP All</b> - <i>Specifically build for SAP Cloud Platform Neo</i></td><td><a href="http://www.eclipse.org/downloads/download.php?file=/dirigible/drops/R-4.2-202001141444/tomcat/sap-all/ROOT.war">tomcat/sap-all/ROOT.war</a></td></tr>
-				<tr><td width="70%"><b>SAP CMS</b> - <i>Specifically build for SAP Cloud Platform Neo Document Service support only</i></td><td><a href="http://www.eclipse.org/downloads/download.php?file=/dirigible/drops/R-4.2-202001141444/tomcat/sap-cms/ROOT.war">tomcat/sap-cms/ROOT.war</a></td></tr>
-				<tr><td width="70%"><b>SAP Ephemeral</b> - <i>Specifically build for SAP Cloud Platform Neo no database required</i></td><td><a href="http://www.eclipse.org/downloads/download.php?file=/dirigible/drops/R-4.2-202001141444/tomcat/sap-all-ephemeral/ROOT.war">tomcat/sap-all-ephemeral/ROOT.war</a></td></tr>
+				<tr><td width="70%"><b>Desktop All</b> - <i>Standalone distributions containing all the features with disabled role based access</i></td><td><a href="http://www.eclipse.org/downloads/download.php?file=/dirigible/drops/R-5.1-202008241951/tomcat/desktop-all/ROOT.war">tomcat/desktop-all/ROOT.war</a></td></tr>
+				<tr><td width="70%"><b>Server All</b> - <i>Useful for all kind of activities like development, operation, monitoring, documentation, transport, etc.</i></td><td><a href="http://www.eclipse.org/downloads/download.php?file=/dirigible/drops/R-5.1-202008241951/tomcat/server-all/ROOT.war">tomcat/server-all/ROOT.war</a></td></tr>
+				<tr><td width="70%"><b>Server Runtime</b> - <i>Useful for production environment where no development tooling is required.</i></td><td><a href="http://www.eclipse.org/downloads/download.php?file=/dirigible/drops/R-5.1-202008241951/tomcat/server-runtime/ROOT.war">tomcat/server-runtime/ROOT.war</a></td></tr>
+				<tr><td width="70%"><b>Server Database</b> - <i>Useful for database administrators, where only the database tooling is required.</i></td><td><a href="http://www.eclipse.org/downloads/download.php?file=/dirigible/drops/R-5.1-202008241951/tomcat/server-database/ROOT.war">tomcat/server-database/ROOT.war</a></td></tr>
+				<tr><td width="70%"><b>Server JavaScript</b> - <i>Useful for JavaScript developers, where only the core functionality is included.</i></td><td><a href="http://www.eclipse.org/downloads/download.php?file=/dirigible/drops/R-5.1-202008241951/tomcat/server-javascript/ROOT.war">tomcat/server-javascript/ROOT.war</a></td></tr>
+				<tr><td width="70%"><b>SAP All</b> - <i>Specifically build for SAP Cloud Platform Neo</i></td><td><a href="http://www.eclipse.org/downloads/download.php?file=/dirigible/drops/R-5.1-202008241951/tomcat/sap-all/ROOT.war">tomcat/sap-all/ROOT.war</a></td></tr>
+				<tr><td width="70%"><b>SAP CMS</b> - <i>Specifically build for SAP Cloud Platform Neo Document Service support only</i></td><td><a href="http://www.eclipse.org/downloads/download.php?file=/dirigible/drops/R-5.1-202008241951/tomcat/sap-cms/ROOT.war">tomcat/sap-cms/ROOT.war</a></td></tr>
+				<tr><td width="70%"><b>SAP Ephemeral</b> - <i>Specifically build for SAP Cloud Platform Neo no database required</i></td><td><a href="http://www.eclipse.org/downloads/download.php?file=/dirigible/drops/R-5.1-202008241951/tomcat/sap-all-ephemeral/ROOT.war">tomcat/sap-all-ephemeral/ROOT.war</a></td></tr>
 				</tbody></table>
 		</td>
 	</tr></tbody></table>
