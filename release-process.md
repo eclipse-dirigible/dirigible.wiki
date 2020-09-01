@@ -126,6 +126,7 @@ Release Process
 
 ### Change Version for Development
 
+    git checkout master
     mvn versions:set -DnewVersion=3.0.3-SNAPSHOT
     mvn clean install
     git add .
