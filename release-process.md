@@ -13,9 +13,9 @@ Release Process
 
 ### Change Version for Release
 
-    mvn versions:set -DnewVersion=3.0.2
+    mvn versions:set -DnewVersion=5.4.0
     git add .
-    git commit -m "version set to 3.0.2 for release"
+    git commit -m "version set to 5.4.0 for release"
     git push
 
 ### Create Branch
@@ -31,7 +31,7 @@ Release Process
 #### Working Directory
 
     cd ~/data/work/releases/dirigible/
-    mkdir <branch> (e.g. 4.1.0)
+    mkdir <branch> (e.g. 5.4.0)
     cd <branch>
 
 
@@ -51,29 +51,10 @@ Release Process
     mkdir ~/data/work/upload/<branch-folder>/tomcat/
     mkdir ~/data/work/upload/<branch-folder>/tomcat/desktop-all
     cp releng/desktop-all/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/desktop-all
-    cp releng/desktop-all/target/dirigible-desktop-all-*.jar ~/data/work/upload/<branch-folder>/tomcat/desktop-all
     mkdir ~/data/work/upload/<branch-folder>/tomcat/server-all
     cp releng/server-all/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/server-all
     mkdir ~/data/work/upload/<branch-folder>/tomcat/server-runtime
     cp releng/server-runtime/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/server-runtime
-    mkdir ~/data/work/upload/<branch-folder>/tomcat/server-database
-    cp releng/server-database/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/server-database
-    mkdir ~/data/work/upload/<branch-folder>/tomcat/server-javascript
-    cp releng/server-javascript/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/server-javascript
-
-#### Local Build (JDK 8)
-
-    export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_172.jdk/Contents/Home
-    mvn clean install -Djava.version=1.8 -DskipTests
-
-#### Prepare for Upload
-
-    mkdir ~/data/work/upload/<branch-folder>/tomcat/sap-all
-    cp releng/sap-all/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/sap-all
-    mkdir ~/data/work/upload/<branch-folder>/tomcat/sap-cms
-    cp releng/sap-cms/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/sap-cms
-    mkdir ~/data/work/upload/<branch-folder>/tomcat/sap-all-ephemeral
-    cp releng/sap-all-ephemeral/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/sap-all-ephemeral
 
 #### Prepare Index for Upload
 
@@ -83,7 +64,7 @@ Release Process
 
 > For releases <branch-folder> should be named as follows: 
 
-    R-<major>.<minor>-<datetime tag> e.g. R-2.1-201510071717
+    R-<major>.<minor>-<datetime tag> e.g. R-5.4-202010231540
 
 > For milestones <branch-folder> should be named as follows: 
 
@@ -93,7 +74,7 @@ Release Process
 ### Remote Copy
 
     cd ~/data/work/upload/
-    scp -r R-4.0-201911241404 ndelchev@build.eclipse.org:/downloads/dirigible/drops/
+    scp -r R-5.4-202010231540 ndelchev@build.eclipse.org:/downloads/dirigible/drops/
 
 ---
 
@@ -127,10 +108,10 @@ Release Process
 ### Change Version for Development
 
     git checkout master
-    mvn versions:set -DnewVersion=3.0.3-SNAPSHOT
+    mvn versions:set -DnewVersion=5.5.0-SNAPSHOT
     mvn clean install
     git add .
-    git commit -m "version set to 3.0.3-SNAPSHOT for development"
+    git commit -m "version set to 5.5.0-SNAPSHOT for development"
     git push
 
 ---
