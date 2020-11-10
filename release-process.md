@@ -43,7 +43,7 @@ Release Process
 
 #### Local Build (JDK 11+)
 
-    mvn clean install
+    mvn clean install -P release
 
 #### Prepare for Upload
 
