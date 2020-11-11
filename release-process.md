@@ -98,6 +98,12 @@ Release Process
 
 ---
 
+#### Create Release Notes
+
+> https://github.com/dirigible-io/dirigible-io.github.io/tree/master/_posts/news
+
+---
+
 ### Draft New Release
 
 > https://github.com/eclipse/dirigible/releases
@@ -117,10 +123,6 @@ Release Process
 
 
 ### Advertising
-
-#### Create News Article
-
-> https://github.com/dirigible-io/dirigible-io.github.io/tree/master/_posts/news
 
 #### Notify community via e-mail
 
