@@ -56,6 +56,8 @@ Release Process
     mkdir ~/data/work/upload/<branch-folder>/tomcat/server-runtime
     cp releng/server-runtime/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/server-runtime
 
+    cd ~/data/work/upload/
+
 #### Prepare Index for Upload
 
 > update the correct release and artefacts paths [/eclipse/dirigible/wiki/release-index-source](/eclipse/dirigible/wiki/release-index-source)
@@ -73,7 +75,6 @@ Release Process
 
 ### Remote Copy
 
-    cd ~/data/work/upload/
     scp -r R-5.4-202010231540 ndelchev@build.eclipse.org:/downloads/dirigible/drops/
 
 ---
@@ -86,9 +87,7 @@ Release Process
 
 ### Upload to Maven Central (JDK 11+)
 
-    export JAVA_HOME=/Library/Java/JavaVirtualMachines/amazon-corretto-11.jdk/Contents/Home/
     cd ~/data/work/releases/dirigible/<branch>/dirigible
-    mvn clean install
     mvn javadoc:jar
     mvn deploy -P release -DskipTests
 
