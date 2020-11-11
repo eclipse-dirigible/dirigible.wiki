@@ -98,13 +98,15 @@ Release Process
 
 ---
 
-#### Create Release Notes
+### Publish Release
+
+#### Create the Release Notes
 
 > https://github.com/dirigible-io/dirigible-io.github.io/tree/master/_posts/news
 
 ---
 
-### Draft New Release
+#### Draft the Release
 
 > https://github.com/eclipse/dirigible/releases
 
