@@ -7,7 +7,8 @@ Engines List
 - [Web](https://github.com/eclipse/dirigible/tree/master/modules/engines/engine-web) - serving the static content via the underlying web container's capabilities e.g. [Apache Tomcat](http://tomcat.apache.org/).
 - [Wiki Markdown](https://github.com/eclipse/dirigible/tree/master/modules/engines/engine-wiki) - a Wiki engine supporting [Markdown](https://daringfireball.net/projects/markdown/syntax) markup language and uses the [Mylyn](https://wiki.eclipse.org/Mylyn/WikiText) underlying framework.
 - [BPM](https://github.com/eclipse/dirigible/tree/master/modules/bpm/bpm-flowable) - a [BPMN](http://www.omg.org/bpmn/) specification supporting engine [Flowable](https://www.flowable.org/).
-- [OData](https://olingo.apache.org/) expose OData services from database tables/views
+- [OData](https://olingo.apache.org/) - expose OData services from database tables/views
+- Command - execute shell commands and bash scripts
 
 ### Deprecated
 - [Javascript Rhino](https://github.com/eclipse/dirigible/tree/master/modules/engines/engine-javascript-rhino) - a Javascript module based on the [Mozilla Rhino](https://developer.mozilla.org/en-US/docs/Mozilla/Projects/Rhino) engine.
