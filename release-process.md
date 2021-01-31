@@ -96,7 +96,7 @@ GitHub Actions:
 
 #### Create the Release Notes
 
-> https://github.com/dirigible-io/dirigible-io.github.io/tree/master/_posts/news
+> https://github.com/dirigible-io/dirigible-io.github.io/tree/master/_posts/releases
 
 ---
 
