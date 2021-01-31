@@ -20,11 +20,15 @@ Release Process
 
 ### Create Branch
 
+GitHub:
+
 > https://github.com/eclipse/dirigible/
 
 ### Build Release
 
-> https://travis-ci.org/eclipse/dirigible
+GitHub Actions:
+
+> https://github.com/eclipse/dirigible/actions
 
 ### Update Downloads
 
