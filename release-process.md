@@ -51,35 +51,25 @@ GitHub Actions:
 
 #### Prepare for Upload
 
-    mkdir ~/data/work/upload/<branch-folder>/
-    mkdir ~/data/work/upload/<branch-folder>/tomcat/
-    mkdir ~/data/work/upload/<branch-folder>/tomcat/desktop-all
-    cp releng/desktop-all/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/desktop-all
-    mkdir ~/data/work/upload/<branch-folder>/tomcat/server-all
-    cp releng/server-all/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/server-all
-    mkdir ~/data/work/upload/<branch-folder>/tomcat/server-runtime
-    cp releng/server-runtime/target/ROOT.war ~/data/work/upload/<branch-folder>/tomcat/server-runtime
+> **release-tag** should be named as follows: 
 
-    cd ~/data/work/upload/
-
-#### Prepare Index for Upload
-
-> update the correct release and artefacts paths [/eclipse/dirigible/wiki/release-index-source](/eclipse/dirigible/wiki/release-index-source)
-
-#### Notes
-
-> For releases <branch-folder> should be named as follows: 
-
-    R-<major>.<minor>-<datetime tag> e.g. R-5.4-202010231540
-
-> For milestones <branch-folder> should be named as follows: 
-
-    M<date tag>-<time tag> e.g. M20151117-1717
+> **R-major.minor.micro-datetime** e.g. _R-5.7.0-202101311021_
 
 
-### Remote Copy
+    mkdir ~/data/work/upload/<release-tag>/
+    mkdir ~/data/work/upload/<release-tag>/tomcat/
+    mkdir ~/data/work/upload/<release-tag>/tomcat/desktop-all
+    cp releng/desktop-all/target/ROOT.war ~/data/work/upload/<release-tag>/tomcat/desktop-all
+    mkdir ~/data/work/upload/<release-tag>/tomcat/server-all
+    cp releng/server-all/target/ROOT.war ~/data/work/upload/<release-tag>/tomcat/server-all
+    mkdir ~/data/work/upload/<release-tag>/tomcat/server-runtime
+    cp releng/server-runtime/target/ROOT.war ~/data/work/upload/<release-tag>/tomcat/server-runtime
 
-    scp -r R-5.4-202010231540 ndelchev@build.eclipse.org:/downloads/dirigible/drops/
+    cd ~/data/work/upload/<release-tag>
+
+    zip <release-tag>-desktop-all.zip tomcat/desktop-all/ROOT.war
+    zip <release-tag>-server-all.zip tomcat/server-all/ROOT.war
+    zip <release-tag>-server-runtime.zip tomcat/server-runtime/ROOT.war
 
 ---
 
