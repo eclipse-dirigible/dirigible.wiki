@@ -42,6 +42,27 @@ API developers have to follow the rules below when introducing new APIs, which r
 
 ```
 
+> Note: for [custom](https://www.graalvm.org/reference-manual/js/NashornMigrationGuide/#java-packages-in-the-javascript-global-object) packages use **Packages** object:
+
+```javascript
+exports.isInert = function() {
+	var output = Packages.io.dirigible.helium.HeliumFacade.isInert();
+	return output;
+};
+```
+
+> Note: an option is to use [JavaImporter](https://docs.oracle.com/javase/10/scripting/using-java-scripts.htm#JSJSG117):
+
+```javascript
+exports.isInert = function() {
+	var helium = new JavaImporter(Packages.io.dirigible.helium);
+	with (helium) {
+		var output = HeliumFacade.isInert();
+		return output;
+	}
+};
+```
+
 2. It is highly recommended the the Java facade and Javascript API module to relate to each other as 1:1
 3. The Javascript modules must be placed in repositories in the GitHub's DirigibleLabs organization following the naming convention "api-XXX" where the XXX is the particular name of the API group of modules e.g. core, http, utils, etc.
 
