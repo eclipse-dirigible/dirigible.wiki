@@ -122,7 +122,22 @@ GitHub Actions:
 
 #### Notify community via e-mail
 
->  Send e-mail to dirigible-dev@eclipse.org
+>  Send e-mail to dirigible-dev@eclipse.org by template:
+
+    Hi All,
+
+    The major/minor/micro version <release version, e.g. 5.7.0> has been released [1] as Type A, ready for download [2] and as Maven dependences [3].
+
+    The branch 'master' has been set to <next release version, e.g. 5.8.0>-SNAPSHOT for development.
+
+    Regards,
+    <sender name>
+
+    [1] https://www.dirigible.io/release/2021/01/31/news_new_release_5_7.html
+    [2] http://download.dirigible.io
+    [3] https://search.maven.org/#search%7Cga%7C1%7Corg.eclipse.dirigible
+
+
 
 #### Share via social media
 
