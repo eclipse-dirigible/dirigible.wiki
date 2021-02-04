@@ -18,6 +18,13 @@ Release Process
     git commit -m "version set to 5.4.0 for release"
     git push
 
+### Trigger GitHub Release Action
+
+```
+git tag v5.4.0
+git push origin v5.4.0
+```
+
 ### Create Branch
 
 GitHub:
