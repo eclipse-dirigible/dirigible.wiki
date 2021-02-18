@@ -89,6 +89,8 @@ GitHub Actions:
 
 >  Send e-mail to dirigible-dev@eclipse.org by template:
 
+> Release: <release version, e.g. 5.7.0>
+
     Hi All,
 
     The major/minor/micro version <release version, e.g. 5.7.0> has been released [1] as Type A, ready for download [2] and as Maven dependences [3].
