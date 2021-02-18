@@ -39,47 +39,6 @@ GitHub Actions:
 
 > https://github.com/eclipse/dirigible/actions
 
-### Update Downloads
-
-#### Working Directory
-
-    cd ~/data/work/releases/dirigible/
-    mkdir <branch> (e.g. 5.4.0)
-    cd <branch>
-
-
-
-#### Reset to Branch
-
-    git clone -b <branch> https://github.com/eclipse/dirigible.git
-    cd dirigible
-
-#### Local Build (JDK 11+)
-
-    mvn clean install -P release
-
-#### Prepare for Upload
-
-> **release-tag** should be named as follows: 
-
-> **R-major.minor.micro-datetime** e.g. _R-5.7.0-202101311021_
-
-
-    mkdir ~/data/work/upload/<release-tag>/
-    mkdir ~/data/work/upload/<release-tag>/tomcat/
-    mkdir ~/data/work/upload/<release-tag>/tomcat/desktop-all
-    cp releng/desktop-all/target/ROOT.war ~/data/work/upload/<release-tag>/tomcat/desktop-all
-    mkdir ~/data/work/upload/<release-tag>/tomcat/server-all
-    cp releng/server-all/target/ROOT.war ~/data/work/upload/<release-tag>/tomcat/server-all
-    mkdir ~/data/work/upload/<release-tag>/tomcat/server-runtime
-    cp releng/server-runtime/target/ROOT.war ~/data/work/upload/<release-tag>/tomcat/server-runtime
-
-    cd ~/data/work/upload/<release-tag>
-
-    zip <release-tag>-desktop-all.zip tomcat/desktop-all/ROOT.war
-    zip <release-tag>-server-all.zip tomcat/server-all/ROOT.war
-    zip <release-tag>-server-runtime.zip tomcat/server-runtime/ROOT.war
-
 ---
 
 ### Validate Trial
@@ -88,11 +47,7 @@ GitHub Actions:
 
 ---
 
-### Upload to Maven Central (JDK 11+)
-
-    cd ~/data/work/releases/dirigible/<branch>/dirigible
-    mvn javadoc:jar
-    mvn deploy -P release -DskipTests
+### Close and Release uploaded content on Maven Central
 
 > https://oss.sonatype.org/#nexus-search;quick~dirigible
   
@@ -103,17 +58,18 @@ GitHub Actions:
 
 ### Publish Release
 
+#### Check the Release
+
+> https://github.com/eclipse/dirigible/releases
+
+---
+
 #### Create the Release Notes
 
 > https://github.com/dirigible-io/dirigible-io.github.io/tree/master/_posts/releases
 
 ---
 
-#### Draft the Release
-
-> https://github.com/eclipse/dirigible/releases
-
----
 
 ### Change Version for Development
 
