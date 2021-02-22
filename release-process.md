@@ -25,6 +25,13 @@ git tag v5.4.0
 git push origin v5.4.0
 ```
 
+### Change Version for Development
+
+    mvn versions:set -DnewVersion=5.5.0-SNAPSHOT
+    git add .
+    git commit -m "version set to 5.5.0-SNAPSHOT for development"
+    git push
+
 > _**Note:** Check https://status.maven.org/ before triggering the release! There could be a **maintenance** going on during the build, if that's the case, usually the `Publish packages to Maven Central` step will fail with **405 Not Allowed**._
 
 ### Create Branch
