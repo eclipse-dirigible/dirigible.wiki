@@ -2,6 +2,7 @@
 * Development
   * [API v4 Guidelines](api-v4-guidelines)
   * [WebIDE Guidelines](webide-v3-guidelines)
+  * [Tests v4 Guidelines](tests-v4-guidelines)
   * [Engines List](engines-v3-list)
   * [Artefacts List](artefacts-v3-list)
   * [Persistence Layer](persistence-layer)
