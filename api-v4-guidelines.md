@@ -1,7 +1,7 @@
 API v4.x Guidelines
 ---
 
-Since version 4.0 the Javascript API supports only Mozilla Rhino and GraalJS
+Since version 4.0 the Javascript API supports only GraalVM Javascript engine.
 
 API developers have to follow the rules below when introducing new APIs, which require communication with the JVM underneath:
 
