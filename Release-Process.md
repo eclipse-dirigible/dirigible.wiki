@@ -96,6 +96,16 @@ Advertising
 - https://www.facebook.com/dirigible.io/
 - https://www.linkedin.com/groups/8413366/
 
+How-to
+---
+
+Delete Tag:
+
+```
+git tag -d v5.4.0
+git push --delete origin v5.4.0
+```
+
 Beer
 ---
 
