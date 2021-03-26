@@ -1,3 +1,8 @@
+Prerequisite
+--
+
+> _**Note:** Send notification in the Slack [eclipse-dirigible](eclipse-dirigible.slack.com) workspace, that release is going to be scheduled._
+
 Release
 ---
 
