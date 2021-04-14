@@ -4,9 +4,10 @@ Prerequisite
 > _**Note:** Send notification in the Slack [eclipse-dirigible](https://eclipse-dirigible.slack.com) workspace, that release is going to be scheduled._
 
 ```
-Hi team,
+@channel Hi team,
 
-Release X.Y.Z is being scheduled for today. Please let us know, if there are any pending changes, that needs to be included in this release. 
+Release X.Y.Z is being scheduled for today.
+Please let us know, if there are any pending changes, that needs to be included in this release. 
 
 Regards,
 XXX
