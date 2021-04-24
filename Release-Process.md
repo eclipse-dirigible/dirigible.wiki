@@ -75,7 +75,10 @@ Release
     git push
     ```
 
-1. Send notification in the Slack [eclipse-dirigible](https://eclipse-dirigible.slack.com) workspace, that release is published:
+Post Release Actions
+—-
+
+> _**Note:** Send notification in the Slack [eclipse-dirigible](https://eclipse-dirigible.slack.com) workspace, that release is published_
 
 ```
 @channel Hi Team,
