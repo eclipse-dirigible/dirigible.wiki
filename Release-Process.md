@@ -76,7 +76,7 @@ Release
     ```
 
 Post Release Actions
-—-
+——
 
 > _**Note:** Send notification in the Slack [eclipse-dirigible](https://eclipse-dirigible.slack.com) workspace, that release is published_
 
