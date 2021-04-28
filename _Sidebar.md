@@ -11,6 +11,7 @@
   * [REST Layer](rest-layer)
     * [REST API](rest-layer-api)
     * [REST Data API](rest-layer-data)
+  * [Submitting changes to IDE projects](Submitting-changes-to-IDE-projects)
 * Operations
   * [Meetings](https://wiki.eclipse.org/Dirigible/Meetings)
   * [Issues](https://github.com/eclipse/dirigible/issues)
