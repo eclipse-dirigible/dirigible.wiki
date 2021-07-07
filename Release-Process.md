@@ -69,9 +69,9 @@ Release
 1. Set the development version:
 
     ```
-    mvn versions:set -DnewVersion=5.5.0-SNAPSHOT
+    mvn versions:set -DnewVersion=6.0.0-SNAPSHOT
     git add .
-    git commit -m "version set to 5.5.0-SNAPSHOT for development"
+    git commit -m "version set to 6.0.0-SNAPSHOT for development"
     git push
     ```
 
