@@ -13,6 +13,31 @@ Regards,
 XXX
 ```
 
+Pre-release
+---
+
+Triggering the `Pre-release` action is useful for test & development purposes, as the output artefacts (Docker images, Buildpacks, Helm charts) will be overridden by the `Release` action.
+
+> _**Note:** No other release artefacts are published (`*.jar`, `*.war`, Release Notes, etc.)._
+
+1. Trigger the GitHub [Pre-release](https://github.com/eclipse/dirigible/actions/workflows/pre-release.yml) action:
+
+    ```
+    git tag pre5.4.0
+    git push origin pre5.4.0
+    ```
+
+1. Wait for the release action to complete.
+
+    > _**Usually it takes around 30 minutes!** To check the pre-release action progress, go [here](https://github.com/eclipse/dirigible/actions/workflows/pre-release.yml)._
+
+1. Drop the pre-release tag
+
+    ```
+    git tag -d pre5.4.0
+    git push --delete origin pre5.4.0
+    ```
+
 Release
 ---
 
