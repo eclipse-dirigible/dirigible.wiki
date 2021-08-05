@@ -20,6 +20,12 @@ Triggering the `Pre-release` action is useful for test & development purposes.
 
 > _**Note:** The output artefacts (`Docker images`, `Buildpacks` and `Helm charts`) will be overridden by the `Release` action. No other release artefacts are published (`*.jar`, `*.war`, `Release Notes`, etc.)._
 
+1. Pull the latest changes:
+
+    ```
+    git pull
+    ```
+
 1. Trigger the GitHub [Pre-release](https://github.com/eclipse/dirigible/actions/workflows/pre-release.yml) action:
 
     ```
