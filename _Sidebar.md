@@ -1,6 +1,7 @@
 * [Home](/eclipse/dirigible/wiki/)
 * Development
   * [API v4 Guidelines](api-v4-guidelines)
+  * [REST Guidelines](rest-guidelines)
   * [WebIDE Guidelines](webide-v3-guidelines)
   * [Tests v4 Guidelines](tests-v4-guidelines)
   * [Engines List](engines-v3-list)
