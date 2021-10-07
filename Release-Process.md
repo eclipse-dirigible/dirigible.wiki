@@ -29,8 +29,8 @@ Triggering the `Pre-release` action is useful for test & development purposes.
 1. Trigger the GitHub [Pre-release](https://github.com/eclipse/dirigible/actions/workflows/pre-release.yml) action:
 
     ```
-    git tag pre6.1.0
-    git push origin pre6.1.0
+    git tag pre6.2.0
+    git push origin pre6.2.0
     ```
 
 1. Wait for the release action to complete.
@@ -40,8 +40,8 @@ Triggering the `Pre-release` action is useful for test & development purposes.
 1. Drop the pre-release tag
 
     ```
-    git tag -d pre6.1.0
-    git push --delete origin pre6.1.0
+    git tag -d pre6.2.0
+    git push --delete origin pre6.2.0
     ```
 
 Release
@@ -57,17 +57,17 @@ Release
 1. Set the release version:
 
     ```
-    mvn versions:set -DnewVersion=6.1.0
+    mvn versions:set -DnewVersion=6.2.0
     git add .
-    git commit -m "version set to 6.1.0 for release"
+    git commit -m "version set to 6.2.0 for release"
     git push
     ```
 
 1. Trigger the GitHub [Release](https://github.com/eclipse/dirigible/actions/workflows/release.yml) action:
 
     ```
-    git tag v6.1.0
-    git push origin v6.1.0
+    git tag v6.2.0
+    git push origin v6.2.0
     ```
 
     > _**Note:** Check https://status.maven.org/ before triggering the release!_
@@ -131,12 +131,12 @@ Advertising
 
     >  Send e-mail to dirigible-dev@eclipse.org by template:
 
-    > Release: <release version, e.g. 6.1.0>
+    > Release: <release version, e.g. 6.2.0>
 
     ```
     Hi All,
 
-    The major/minor/micro version <release version, e.g. 6.1.0> has been released [1] as Type A, ready for download [2] and as Maven dependences [3].
+    The major/minor/micro version <release version, e.g. 6.2.0> has been released [1] as Type A, ready for download [2] and as Maven dependences [3].
 
     The branch 'master' has been set to <next release version, e.g. 7.0.0>-SNAPSHOT for development.
 
@@ -162,8 +162,8 @@ How-to
 Delete Tag:
 
 ```
-git tag -d v6.1.0
-git push --delete origin v6.1.0
+git tag -d v6.2.0
+git push --delete origin v6.2.0
 ```
 
 Beer
