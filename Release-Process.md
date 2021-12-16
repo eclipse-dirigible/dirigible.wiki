@@ -168,7 +168,7 @@ git push --delete origin v6.2.0
 
 Add new GitHub secret:
 
-Open an issue to the Eclipse Foundation - Help Desk: https://gitlab.eclipse.org/eclipsefdn/helpdesk
+> Open an issue to the Eclipse Foundation - Help Desk: https://gitlab.eclipse.org/eclipsefdn/helpdesk
 
 Beer
 ---
