@@ -125,7 +125,7 @@ Advertising
 
 1. Create the Release Notes:
 
-    > _Go to: https://github.com/dirigible-io/dirigible-io.github.io/tree/master/_posts/releases_
+    > _Go to: https://github.com/dirigible-io/dirigible-io.github.io/edit/master/docs-releases_
 
 1. Notify community via e-mail
 
@@ -143,7 +143,7 @@ Advertising
     Regards,
     <sender name>
 
-    [1] https://www.dirigible.io/release/2021/01/31/news_new_release_5_7.html
+    [1] https://www.dirigible.io/releases/2022/02/13/news-new-release-6-2/
     [2] http://download.dirigible.io
     [3] https://search.maven.org/#search%7Cga%7C1%7Corg.eclipse.dirigible
     ```
