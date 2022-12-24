@@ -57,17 +57,17 @@ Release
 1. Set the release version:
 
     ```
-    mvn versions:set -DnewVersion=6.3.0
+    mvn versions:set -DnewVersion=7.0.0
     git add .
-    git commit -m "version set to 6.3.0 for release"
+    git commit -m "version set to 7.0.0 for release"
     git push
     ```
 
 1. Trigger the GitHub [Release](https://github.com/eclipse/dirigible/actions/workflows/release.yml) action:
 
     ```
-    git tag v6.3.0
-    git push origin v6.3.0
+    git tag v7.0.0
+    git push origin v7.0.0
     ```
 
     > _**Note:** Check https://status.maven.org/ before triggering the release!_
@@ -100,9 +100,9 @@ Release
 1. Set the development version:
 
     ```
-    mvn versions:set -DnewVersion=7.0.0-SNAPSHOT
+    mvn versions:set -DnewVersion=8.0.0-SNAPSHOT
     git add .
-    git commit -m "version set to 7.0.0-SNAPSHOT for development"
+    git commit -m "version set to 8.0.0-SNAPSHOT for development"
     git push
     ```
 
@@ -131,14 +131,14 @@ Advertising
 
     >  Send e-mail to dirigible-dev@eclipse.org by template:
 
-    > Release: <release version, e.g. 6.3.0>
+    > Release: <release version, e.g. 7.0.0>
 
     ```
     Hi All,
 
-    The major/minor/micro version <release version, e.g. 6.3.0> has been released [1] as Type A, ready for download [2] and as Maven dependences [3].
+    The major/minor/micro version <release version, e.g. 7.0.0> has been released [1] as Type A, ready for download [2] and as Maven dependences [3].
 
-    The branch 'master' has been set to <next release version, e.g. 7.0.0>-SNAPSHOT for development.
+    The branch 'master' has been set to <next release version, e.g. 8.0.0>-SNAPSHOT for development.
 
     Regards,
     <sender name>
