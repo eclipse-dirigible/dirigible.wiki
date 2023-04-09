@@ -14,11 +14,8 @@
     * [REST Data API](rest-layer-data)
   * [Submitting changes to IDE projects](Submitting-changes-to-IDE-projects)
 * Operations
-  * [Meetings](https://wiki.eclipse.org/Dirigible/Meetings)
   * [Issues](https://github.com/eclipse/dirigible/issues)
   * [Release Process](release-process)
   * [Helm Charts](helm-charts)
-* [Previous Versions](v2,v3)
-  * [API v3 Guidelines](api-v3-guidelines)
 * [Contacts](https://dev.eclipse.org/mailman/listinfo/dirigible-dev)
 * [Site](http://www.dirigible.io)
