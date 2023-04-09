@@ -48,35 +48,11 @@ Release
 ---
 
 1. Check the [Build](https://github.com/eclipse/dirigible/actions/workflows/build.yml) GitHub action status.
-1. Pull the latest changes:
-
-    ```
-    git pull
-    ```
- 
-1. Set the release version:
-
-    ```
-    mvn versions:set -DnewVersion=7.0.0
-    git add .
-    git commit -m "version set to 7.0.0 for release"
-    git push
-    ```
-
-1. Trigger the GitHub [Release](https://github.com/eclipse/dirigible/actions/workflows/release.yml) action:
-
-    ```
-    git tag v7.0.0
-    git push origin v7.0.0
-    ```
-
-    > _**Note:** Check https://status.maven.org/ before triggering the release!_
-
-    > _There could be a **maintenance** going on during the build, if that's the case, usually the `Publish packages to Maven Central` step will fail with **405 Not Allowed**._
+1. Go to the [Release](https://github.com/eclipse/dirigible/actions/workflows/release.yml) GitHub action and fill the form `Run workflow`.
 
 1. Wait for the release action to complete.
 
-    > _**Usually it takes around 1 hour!** To check the release action progress, go [here](https://github.com/eclipse/dirigible/actions/workflows/release.yml)._
+    > _**Usually it takes around an hour!** To check the release action progress, go [here](https://github.com/eclipse/dirigible/actions/workflows/release.yml)._
 
 1. Check the **latest** release:
 
@@ -96,15 +72,6 @@ Release
 1. Validate Trial:
 
     > _Go to: http://trial.dirigible.io and check the version from the **About** view._
-
-1. Set the development version:
-
-    ```
-    mvn versions:set -DnewVersion=8.0.0-SNAPSHOT
-    git add .
-    git commit -m "version set to 8.0.0-SNAPSHOT for development"
-    git push
-    ```
 
 Post Release Actions
 ---
