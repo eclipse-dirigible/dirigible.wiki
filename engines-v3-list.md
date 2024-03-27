@@ -3,7 +3,7 @@ Engines List
 
 ### Engines
 
-- [Javascript GraalVM JS](https://github.com/eclipse/dirigible/tree/master/modules/engines/engine-javascript-graalvm) - a Javascript module based on the [GraalVM JS](https://www.graalvm.org/reference-manual/js/) engine.
+- [Javascript GraalVM JS](https://github.com/eclipse/dirigible/tree/master/modules/engines/engine-graalium) - a Javascript module based on the [GraalVM JS](https://www.graalvm.org/reference-manual/js/) engine.
 - [Web](https://github.com/eclipse/dirigible/tree/master/modules/engines/engine-web) - serving the static content via the underlying web container's capabilities e.g. [Apache Tomcat](http://tomcat.apache.org/).
 - [Wiki Markdown](https://github.com/eclipse/dirigible/tree/master/modules/engines/engine-wiki) - a Wiki engine supporting [Markdown](https://daringfireball.net/projects/markdown/syntax) markup language and uses the [Mylyn](https://wiki.eclipse.org/Mylyn/WikiText) underlying framework.
 - [BPM](https://github.com/eclipse/dirigible/tree/master/modules/bpm/bpm-flowable) - a [BPMN](http://www.omg.org/bpmn/) specification supporting engine [Flowable](https://www.flowable.org/).
