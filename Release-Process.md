@@ -13,37 +13,6 @@ Regards,
 XXX
 ```
 
-Pre-release
----
-
-Triggering the `Pre-release` action is useful for test & development purposes.
-
-> _**Note:** The output artefacts (`Docker images`, `Buildpacks` and `Helm charts`) will be overridden by the `Release` action. No other release artefacts are published (`*.jar`, `*.war`, `Release Notes`, etc.)._
-
-1. Pull the latest changes:
-
-    ```
-    git pull
-    ```
-
-1. Trigger the GitHub [Pre-release](https://github.com/eclipse/dirigible/actions/workflows/pre-release.yml) action:
-
-    ```
-    git tag pre6.3.0
-    git push origin pre6.3.0
-    ```
-
-1. Wait for the release action to complete.
-
-    > _**Usually it takes around 30 minutes!** To check the pre-release action progress, go [here](https://github.com/eclipse/dirigible/actions/workflows/pre-release.yml)._
-
-1. Drop the pre-release tag
-
-    ```
-    git tag -d pre6.3.0
-    git push --delete origin pre6.3.0
-    ```
-
 Release
 ---
 
@@ -64,7 +33,7 @@ Release
 
 1. **_Close_** and **_Release_** the uploaded content to Maven Central:
 
-    Login to: https://oss.sonatype.org/#stagingRepositories
+    Login to: https://s01.sonatype.org/#stagingRepositories
   
     - Close
     - Release
